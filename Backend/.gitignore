@@ -1,0 +1,21 @@
+
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+node_modules/
+node_modules
+.env
+
+# Common
+.vscode/
+.idea/
+*.log
+dist/
+build/

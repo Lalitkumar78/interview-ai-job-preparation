@@ -1,0 +1,111 @@
+{
+  "matchScore": 85,
+  "technicalQuestions": [
+    {
+      "question": "Explain the Event Loop in Node.js and how it handles asynchronous operations.",
+      "intention": "To assess the candidate's deep understanding of the Node.js runtime environment and non-blocking I/O.",
+      "answer": "Explain the phases of the event loop (timers, I/O callbacks, idle, poll, check, close). Mention the role of the libuv library, the difference between microtasks (process.nextTick, Promises) and macrotasks (setTimeout, setImmediate), and how the event loop allows Node.js to be performant despite being single-threaded."
+    },
+    {
+      "question": "How did you achieve a 35% reduction in query response time using MongoDB indexing and aggregation?",
+      "intention": "To verify the candidate's practical experience with database optimization mentioned in their resume.",
+      "answer": "Discuss specific strategies: identifying slow queries using the Profiler or explain() method, choosing between single-field and compound indexes, ensuring covered queries, and optimizing aggregation pipelines using $match, $project, $group, and $lookup efficiently."
+    },
+    {
+      "question": "What are the common strategies for implementing caching with Redis in a Node.js application?",
+      "intention": "To evaluate the candidate's knowledge of performance optimization and state management.",
+      "answer": "Explain the Cache-Aside (Lazy Loading) pattern where the app checks the cache first, then the DB, then updates the cache. Discuss TTL (Time To Live) settings to prevent stale data, cache invalidation strategies, and using Redis for session management or rate limiting."
+    },
+    {
+      "question": "Can you describe the process and challenges of migrating a monolithic application to a modular service-based architecture?",
+      "intention": "To test the candidate's architectural thinking and understanding of system design.",
+      "answer": "Focus on identifying bounded contexts, managing shared databases vs. database-per-service, handling inter-service communication (REST vs. Message Queues), and maintaining data consistency. Discuss deployment and observability challenges during the transition."
+    }
+  ],
+  "behavioralQuestions": [
+    {
+      "question": "Tell me about a time you had a technical disagreement with a team member during the migration to a modular architecture.",
+      "intention": "To assess communication skills, collaboration, and conflict resolution.",
+      "answer": "Use the STAR method (Situation, Task, Action, Result). Focus on presenting data-driven arguments, listening to the other perspective, and reaching a consensus that prioritized the project's health and scalability."
+    },
+    {
+      "question": "Describe a situation where you had to learn a new technology quickly to meet a project deadline.",
+      "intention": "To evaluate adaptability and self-driven learning capabilities.",
+      "answer": "Mention the AI Resume Builder project and learning the Gemini API or Puppeteer. Explain the resources used (documentation, tutorials, community forums) and how you applied the learning immediately to deliver the feature on time."
+    }
+  ],
+  "skillGaps": [
+    {
+      "skill": "Message Queues (Kafka/RabbitMQ)",
+      "severity": "medium"
+    },
+    {
+      "skill": "Advanced DevOps (CI/CD workflows)",
+      "severity": "low"
+    },
+    {
+      "skill": "Distributed Systems experience",
+      "severity": "medium"
+    },
+    {
+      "skill": "Production-grade Docker experience",
+      "severity": "low"
+    }
+  ],
+  "preparationPlan": [
+    {
+      "day": 1,
+      "focus": "Node.js Internals and Performance",
+      "tasks": [
+        "Deep dive into the Event Loop, Thread Pool, and Buffer management.",
+        "Review Streams and Pipe modules for handling large data.",
+        "Practice implementing custom error handling and middleware in Express."
+      ]
+    },
+    {
+      "day": 2,
+      "focus": "Advanced Database Optimization",
+      "tasks": [
+        "Study MongoDB indexing strategies: Compound, TTL, and Text indexes.",
+        "Practice writing complex Aggregation Pipelines for data analytics.",
+        "Review MongoDB transactions and ACID compliance in distributed environments."
+      ]
+    },
+    {
+      "day": 3,
+      "focus": "System Design and Caching",
+      "tasks": [
+        "Study System Design patterns: Load Balancing, Horizontal vs. Vertical Scaling.",
+        "Implement a Redis caching layer for a sample API with proper cache invalidation.",
+        "Read about Rate Limiting and Circuit Breaker patterns."
+      ]
+    },
+    {
+      "day": 4,
+      "focus": "Microservices and Messaging",
+      "tasks": [
+        "Learn the basics of RabbitMQ or Kafka for asynchronous communication.",
+        "Understand the difference between Request-Response and Pub/Sub models.",
+        "Research SAGA patterns for managing distributed transactions."
+      ]
+    },
+    {
+      "day": 5,
+      "focus": "Containerization and CI/CD",
+      "tasks": [
+        "Practice Dockerizing a multi-container MERN application using Docker Compose.",
+        "Learn basic GitHub Actions or Jenkins concepts for automated testing and deployment.",
+        "Review environment variable management and secrets handling in production."
+      ]
+    },
+    {
+      "day": 6,
+      "focus": "Behavioral and Mock Interviews",
+      "tasks": [
+        "Prepare STAR stories for past projects, especially the tech migration.",
+        "Conduct a mock interview focusing on explaining technical choices and trade-offs.",
+        "Review the job description to align project examples with specific company needs."
+      ]
+    }
+  ]
+}
