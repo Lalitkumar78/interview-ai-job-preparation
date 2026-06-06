@@ -162,9 +162,3 @@ Knowledge of cloud platforms (AWS, Azure, GCP).
 Familiarity with TypeScript.
 Experience with microservices architecture.
 `
-
-module.exports = {
-    resume,
-    selfDescription,
-    jobDescription    
-}
